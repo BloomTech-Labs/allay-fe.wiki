@@ -1,7 +1,7 @@
 # Component Tree
 
-## Auth
-### Login.js
+# /Auth
+## Login.js
 Component rendered in the root route. Handles email and password inputs for authentication. 
 
 Routes to '/dashboard' on successful login.
@@ -34,7 +34,7 @@ Stores in Local Storage:
 * id as 'userId'
 * email as 'email'
 
-### Signup.js
+## Signup.js
 Component rendered in '/signup' route. Allows user to quickly sign up with few fields, or return to login page. All fields in Signup.js are required and have validation associated with each. Emails are unique, but there is no feedback if someone tries signing up with an email that has already been used.
 
 Routes to '/dashboard' upon successful signup.
@@ -74,7 +74,7 @@ Stores in Local Storage:
 * id as 'userId'
 * email as 'email'
 
-### Signup-Additional.js
+## Signup-Additional.js
 Component rendered in '/signup' route. This component is only rendered if the 'Add Additional Information' text is clicked in Signup.js. Contains many fields for additional profile information, and cloudinary image/resume uploads.
 
 These fields get added to the signup object that gets sent to the back-end regardless if they're filled in or not. If they are not filled in they default to `null`
