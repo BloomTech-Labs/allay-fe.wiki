@@ -153,6 +153,10 @@ Sends:
 }
 ```
 
+
+***
+
+
 ## DashboardHome.js
 Rendered on the '/dashboard' route after logging in. This is a parent component for Navbar.js and ReviewCard.js. 
 
