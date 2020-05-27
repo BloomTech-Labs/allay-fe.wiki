@@ -112,5 +112,18 @@ Only sends changed inputs(i.e. user only wants to change their job title):
 ### ProgressHeader.js
 This component renders at the top of the '/dashboard/add-review' route. Shows progress completed based on the amount of inputs completed in either review process.
 
-### ReviewForm2.js
-Leftover from Labs21, not sure if it's needed.
+## /UserProfile
+### ProfilePage.js
+Rendered on the '/profile/:id' route to display either the currently logged in user's profile, or the profile of a user who created a review. If the id in localstorage and the id in the url match, it will display the edit profile icon in the top right. Also displays the ProfilePageReview.js component below a user's profile.
+
+### ProfilePageReview.js
+Rendered on the '/profile/:id' route. Displays reviews written by the user who's id is displayed in the url.
+
+### EditUserProfile.js
+Rendered on the '/profile/:id/edit' route and is only available if the localstorage id matches the url id. This form will autofill all inputs based on the user's information. User's can change any of these inputs to update their profile.
+
+On successful submission routes the user back to '/profile/:id' 
+
+Sends:
+
+
