@@ -125,5 +125,49 @@ Rendered on the '/profile/:id/edit' route and is only available if the localstor
 On successful submission routes the user back to '/profile/:id' 
 
 Sends:
+```
+{
+  cohort: "FT-27"
+  contact_email: null
+  dribble: null
+  email: "something@something.com"
+  employed_company: null
+  employed_remote: false
+  employed_start: null
+  employed_title: null
+  field_of_study: null
+  first_name: "John"
+  github: null
+  graduated: null
+  highest_ed: null
+  last_name: "Doe"
+  linked_in: null
+  location: "undefined undefined"
+  portfolio: null
+  prior_experience: false
+  profile_image: null
+  resume: null
+  slack: null
+  tlsl_experience: false
+  track_id: 2
+}
+```
 
+## DashboardHome.js
+Rendered on the '/dashboard' route after logging in. This is a parent component for Navbar.js and ReviewCard.js. 
 
+Holds the useEffects with logic that control the filtering of reviews. Functions that allow changing the filters are passed in props to the Navbar.js component. On load, all review cards will be requested from the back-end to be mapped through based on filters.
+
+## NavBar.js
+Rendered on the '/dashboard' route and displays the Allay logo, a menu button as profile image, review filters, and a link to the '/dashboard/add-review' route.
+
+The menu button image has links to the logged in user's profile, edit profile page, and to logout.
+
+The review filters are controlled using the handleTrack and handleType functions. These functions utilize the props passed down from DashboardHome.js to change state arrays of track filters and review type filters.
+
+## ReviewCard.js
+Rendered on the '/dashboard' route and displays a single review with a popup modal on click. Also, contains the edit and delete buttons if the logged in user created the review. As well as admin buttons to delete the review and block the user.
+
+On the modal the user image and name of the person who created it will be displayed, this can be clicked to be taken to their profile.
+
+The company logos are obtained from a third party website called [Clearbit](https://clearbit.com/logo). It returns a logo based on a company name in the request url, like ``https://logo.clearbit.com/${review.logo}``.
