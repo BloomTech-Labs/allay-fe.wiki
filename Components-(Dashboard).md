@@ -29,3 +29,88 @@ Sends:
 }
 ```
 
+### FormController.js
+This form controller is rendered when the 'add review' button on the dashboard is clicked. The form controller asks whether the user would like to submit a interview review or company review, or cancel. If a review is clicked, it sets the appropriate review variable to true, and will show either the InterviewForm.js or CompanyReviewForm.js component.
+
+### InterviewForm.js
+This form component will render if the interview review option is chosen in the '/dashboard/add-review' route. Inputs will show in groups or individually one at a time. Each set is controlled by a tag state, time function, and routing function to control the messaging style form.
+
+Once the submit button is clicked, it will route back to '/dashboard'
+
+Sends:
+```
+{
+    job_title: "Full Stack Developer",
+    city: "Los Angeles",
+    state_id: 5,
+    company_name: "Twitch",
+    phone_interview: false,
+    resume_review: false,
+    take_home_assignments: false,
+    online_coding_assignments: false,
+    portfolio_review: false,
+    screen_share: true,
+    open_source_contribution: false,
+    side_projects: false,
+    comment: "What is Lorem ipsum?",
+    difficulty_rating: 4,
+    salary: "1234567",
+    review_type_id: 2,
+    overall_rating: 3,
+    offer_status_id: "2"
+}
+```
+
+### CompanyReviewForm.js
+This form component will render if the company review option is chosen in the '/dashboard/add-review' route. Inputs will show in groups or individually one at a time. Each set is controlled by a tag state, time function, and routing function to control the messaging style form.
+
+Once the submit button is clicked, it will route back to '/dashboard'
+
+Sends:
+```
+{
+    work_status_id: 1
+    job_title: "Software Geniius"
+    city: "Nashville"
+    state_id: 42
+    start_date: 2010
+    end_date: 2012
+    company_name: "Facet Biotech"
+    comment: "What is Lorem ipsum?"
+    typical_hours: 50
+    salary: 6000
+    review_type_id: 1
+    overall_rating: 3
+}
+```
+
+### EditInterviewForm.js
+This form component will render if a user clicks the edit review icon on the modal of their own review. Displays on the route '/dashboard/interview/:id'.
+
+On successful submission routes the user back to '/dashboard'
+
+Only sends changed inputs(i.e. user only wants to change their comment):
+```
+{
+  id: //id of review,
+  comment: 'This is a changed comment'
+}
+```
+
+### EditReviewForm.js
+This form component will render if a user clicks the edit review icon on the modal of their own review. Displays on the route '/dashboard/review/:id'.
+
+On successful submission routes the user back to '/dashboard'
+
+Only sends changed inputs(i.e. user only wants to change their job title):
+```
+{
+  id: {/* id of review */},
+  job_title: 'Engineer 2'
+}
+```
+### ProgressHeader.js
+This component renders at the top of the '/dashboard/add-review' route. Shows progress completed based on the amount of inputs completed in either review process.
+
+### ReviewForm2.js
+Leftover from Labs21, not sure if it's needed.
