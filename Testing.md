@@ -31,19 +31,19 @@ This test verifies that a user can create and submit a company review. This test
 This test verifies that a user can successfully create an interview review. This test is currently passing. 
 
 ## delete_test.js
-This test verifies that a user can delete a review they have posted. This test is currently passing only because the problem area in the test has been commented out. 
+This test verifies that a user can delete a review they have posted. This test is currently passing.
 
 ## editInterview_test.js
-This test verifies that a user can edit their interview review. This test is currently not passing because the EditInterviewForm.js component does not work. 
+This test verifies that a user can edit their interview review. This test is currently passing because problem testing portion has ben commented out because the EditInterviewForm.js component does not work. 
 
 ## editReview_test.js
-This test verifies that a user can edit their company review. This test is currently not passing because the EditReviewForm.js component does not work. 
+This test verifies that a user can edit their company review. This test is currently passing because problem testing portion has ben commented out because the EditReviewForm.js component does not work. 
 
 ## login_test.js
 This test verifies that a user can successfully log in. This test is currently passing. 
 
 ## logout_test.js
-This test verifies that a user can successfully log out. This test is currently not passing for unknown reason. 
+This test verifies that a user can successfully log out. This test is currently passing. 
 
 ## registration_test.js
 This test verifies that a new user can successfully fill out the Signup.js and Signup-Additional.js forms. It is currently passing but before it is run each time a new test user name, last name and email must be entered in the test. 
@@ -54,11 +54,9 @@ This test is a template to show how to test for this application.  This test is 
 ## searchBar_test.js
 This test verifies that no reviews are returned on an unsuccessful search. This test is currently passing but should be refactored to be more accurate. 
 
-## updateUserProfile_test.js
-This test verifies that a user can update their profile. This test is currently passing only because problem code has been commented out. 
+## userProfileAndEdit_test.js
+This test verifies that a user can update their profile. This test is currently passing.
 
-## userProfile_test.js
-This test verifies that a user can access their profile. This test is currently passing only because problem code has been commented out. 
 
 
 
