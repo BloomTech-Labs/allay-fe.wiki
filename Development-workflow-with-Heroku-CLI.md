@@ -17,8 +17,5 @@
 Click "Personal" drop drop menu, then "lambda-school". Next select the staging app listed for allay-fe (labs-21-allay-fe). For the back end staging, select "allay-staging-be" listed when you log into Heroku for your labs team. 
 
 
-
-
 * Heroku CLI documentation: [Heroku CLI installation](https://devcenter.heroku.com/articles/heroku-cli )
-## Video on Heroku workflow: [Labs staging workflow](https://www.youtube.com/watch?v=HKnuaH6Dpio&amp=&feature=emb_logo)
-* 
+## Video on Heroku workflow: [Labs heroku workflow](https://www.youtube.com/watch?v=NHxt5MLT_ZI)
