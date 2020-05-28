@@ -14,7 +14,7 @@ We chose cypress for its flexibility and ease of use. Cypress has amazing UI too
 
 ***
 
-#/integration
+# /integration
 ## admin_bind_button_test.js
 This test verifies that an admin can bind a user. This test is currently passing.
 
