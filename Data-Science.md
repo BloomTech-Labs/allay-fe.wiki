@@ -2,9 +2,9 @@ In files [InterviewForm.js](https://github.com/Lambda-School-Labs/allay-fe/blob/
 
 `{data: {…}, status: 200, statusText: "OK", headers: {…}, config: {…}, …}
 `
-`data:{
-    comment: "sdcscs",
-    flag: 0,
-    score: 0.00030383397825062275,
-    ...
-}`
+`data:{`
+    `comment: "sdcscs",`
+    `flag: 0,`
+   ` score: 0.00030383397825062275,`
+   ` ...`
+`}`
