@@ -5,5 +5,5 @@ In files [InterviewForm.js](https://github.com/Lambda-School-Labs/allay-fe/blob/
     comment: "sdcscs",
     flag: 0,
     score: 0.00030383397825062275,
-    ...
+    
 }```
