@@ -21,3 +21,19 @@ The 'postReview' action creator dispatches 'POST_REVIEW_START', 'POST_REVIEWS_SU
 The 'editReview' action creator dispatches 'EDIT_REVIEW_START', 'EDIT_REVIEWS_SUCCESS', and 'EDIT_REVIEWS_FAILURE' actions on start, success, and failure. Makes a PUT request to the '/users/:userID/reviews/:reviewID' endpoint to update a single review.
 
 The 'deleteReview' action creator dispatches 'DELETE_REVIEW_START', 'DELETE_REVIEWS_SUCCESS', and 'DELETE_REVIEWS_FAILURE' actions on start, success, and failure. Makes a DELETE request to the '/users/:userID/reviews/:reviewID' endpoint to delete a single review.
+
+## reviewActions.js
+Actions for CRUD operations with companies, includes the 'getCompanies', 'postCompany' action creators.
+
+The 'getCompanies' action creator dispatches 'FETCH_COMPANIES_START', 'FETCH_COMPANIES_SUCCESS', and 'FETCH_COMPANIES_FAILURE' actions on start, success, and failure. Makes a GET request to the '/companies' endpoint to get an array of all companies.
+
+The 'postCompany' action creator dispatches 'POST_COMPANY_START', 'POST_COMPANY_SUCCESS', and 'POST_COMPANY_FAILURE' actions on start, success, and failure. Makes a POST request to the '/companies' endpoint to create a new company.
+
+## userActions.js
+Actions for CRUD operations with users, includes the 'getUser', 'updateUser', 'blockUser' action creators.
+
+The 'getUser' action creator dispatches 'FETCH_USER_START', 'FETCH_USER_SUCCESS', and 'FETCH_USER_FAILURE' actions on start, success, and failure. Makes a GET request to the '/users/:id' endpoint to get information for a single user.
+
+The 'updateUser' action creator dispatches 'EDIT_USER_START', 'EDIT_USER_SUCCESS', and 'EDIT_USER_FAILURE' actions on start, success, and failure. Makes a PUT request to the '/users/:id' endpoint to update information for a single user.
+
+The 'blockUser' action creator dispatches 'BLOCK_USER_START', 'BLOCK_USER_SUCCESS', and 'BLOCK_USER_FAILURE' actions on start, success, and failure. Makes a PUT request to the '/users/:id' endpoint to toggle the 'blocked' status for a user.
