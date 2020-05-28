@@ -1,4 +1,5 @@
-In files [InterviewForm.js](https://github.com/Lambda-School-Labs/allay-fe/blob/master/src/components/Dashboard/Forms/InterviewForm.js) and [CompanyReviewForm.js](https://github.com/Lambda-School-Labs/allay-fe/blob/master/src/components/Dashboard/Forms/CompanyReviewForm.js) function called "sendInfoToDS" sends user comments to Data Science team for review and gives back info on how harmful/inappropriate the comments are.
+In files 
+[InterviewForm.js](https://github.com/Lambda-School-Labs/allay-fe/blob/master/src/components/Dashboard/Forms/InterviewForm.js) and [CompanyReviewForm.js](https://github.com/Lambda-School-Labs/allay-fe/blob/master/src/components/Dashboard/Forms/CompanyReviewForm.js) function called "sendInfoToDS" sends user comments to Data Science team for review and gives back info on how harmful/inappropriate the comments are.
 
 example bellow:
 
